@@ -1,0 +1,224 @@
+\documentclass[12pt,a4paper]{article}
+
+% Paquetes
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+
+% Colores personalizados
+\definecolor{azulgit}{RGB}{24,80,50}
+\definecolor{grisclaro}{RGB}{245,245,245}
+
+% Configuración de hipervínculos
+\hypersetup{
+    colorlinks=true,
+    linkcolor=azulgit,
+    urlcolor=azulgit,
+    citecolor=azulgit
+}
+
+% Encabezado y pie de página
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\textcolor{azulgit}{\small Programadores Por La Paz}}
+\fancyhead[R]{\textcolor{azulgit}{\small Semana 6}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Títulos
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{azulgit}}
+  {\thesection}{1em}{}
+\titleformat{\subsection}
+  {\normalfont\large\bfseries\color{azulgit!80!black}}
+  {\thesubsection}{1em}{}
+
+\begin{document}
+
+% Título
+\begin{titlepage}
+    \centering
+    \vspace*{2cm}
+    
+    {\Huge\bfseries\textcolor{azulgit}{DOCUMENTO DE PRESENTACIÓN}\\[0.5cm]}
+    {\Large\textcolor{azulgit!70!black}{Tarea Semana 6}}\\[1cm]
+    
+    \vspace{1cm}
+    
+    {\Large JSON, req.body y Peticiones POST}\\[2cm]
+    
+    \vspace{2cm}
+    
+    {\large\textbf{Programa:}}\\
+    {\large Programadores Por La Paz}\\[1.5cm]
+    
+    {\large\textbf{Universidad de Cartagena}}\\[2cm]
+    
+    \vfill
+    
+    {\large\textbf{Estudiante:}}\\
+    {\Large Devin Polanco Romero}\\[1cm]
+    
+    {\large Junio 2026}
+    
+\end{titlepage}
+
+% Índice
+\tableofcontents
+\newpage
+
+% Contenido principal
+\section{Información General}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|>{\bfseries}l|l|}
+\hline
+\textbf{Campo} & \textbf{Detalle} \\
+\hline
+Estudiante & Devin Polanco Romero \\
+\hline
+Programa & Programadores Por La Paz \\
+\hline
+Institución & Universidad de Cartagena \\
+\hline
+Actividad & Tarea Semana 6 \\
+\hline
+Tema & JSON, req.body y Peticiones POST \\
+\hline
+Fecha & Junio 2026 \\
+\hline
+\end{tabular}
+\caption{Información de la actividad}
+\end{table}
+
+\section{Enlace del Repositorio}
+
+El desarrollo de la actividad fue publicado en el siguiente repositorio de GitHub:
+
+\vspace{0.5cm}
+
+\begin{center}
+\large
+\url{https://github.com/DevCorpSoftwareFactory/Programadores_Para_La_Paz_Semana_6}
+\end{center}
+
+\vspace{0.5cm}
+
+\noindent La carpeta \texttt{semana6} contiene todos los archivos solicitados para la entrega de la actividad.
+
+\section{Objetivo de la Semana}
+
+Comprender cómo recibir y procesar datos enviados por el usuario, aprender a trabajar con \textbf{JSON}, entender el uso de \textbf{req.body} en Express y construir un pequeño servicio que registre información enviada desde un cliente.
+
+\section{Desarrollo de la Actividad}
+
+\subsection{Preguntas de Selección Múltiple}
+
+Se respondieron cuatro preguntas sobre JSON y Express:
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
+    \item \textbf{¿Qué es JSON?} \\
+    Respuesta: Un formato de intercambio de datos usado entre aplicaciones.
+    
+    \item \textbf{¿Qué permite express.json() en una aplicación Express?} \\
+    Respuesta: Leer datos enviados en formato JSON en una petición.
+    
+    \item \textbf{¿Dónde se encuentran los datos enviados en una petición POST?} \\
+    Respuesta: req.body.
+    
+    \item \textbf{¿Cuál representa correctamente un objeto JSON?} \\
+    Respuesta: \{ ``nombre'': ``Juan'' \}.
+\end{enumerate}
+
+\subsection{Servidor que Recibe Datos POST}
+
+Se creó un servidor Express con dos rutas POST que procesan datos en formato JSON:
+
+\begin{description}
+    \item[POST /registro] Recibe nombre y mensaje, devuelve un JSON de confirmación con los datos recibidos.
+    \item[POST /incidencia] Recibe tipo y descripción de una incidencia comunitaria, devuelve un JSON de registro.
+\end{description}
+
+\subsection{Resultados de Pruebas}
+
+Se probaron ambas rutas con POSTMAN y Thunder Client:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Ruta} & \textbf{JSON Enviado} & \textbf{Respuesta} \\
+\hline
+/registro & \{``nombre'':``Maria''\} & \{``estado'':``Datos recibidos''\} \\
+\hline
+/incidencia & \{``tipo'':``Iluminación''\} & \{``mensaje'':``Incidencia registrada''\} \\
+\hline
+\end{tabular}
+\caption{Resultados de pruebas de cada ruta}
+\end{table}
+
+\subsection{Reflexión}
+
+Se desarrolló una reflexión sobre la importancia de recibir reportes ciudadanos de forma estructurada, destacando:
+
+\begin{itemize}
+    \item La estructuración de datos facilita el procesamiento automático
+    \item Los reportes ciudadanos se organizan de manera eficiente
+    \item La tecnología al servicio de la comunidad fortalece la participación
+    \item Los servicios digitales claros generan confianza ciudadana
+\end{itemize}
+
+\section{Archivos Entregados}
+
+La carpeta \texttt{semana6} contiene los siguientes archivos:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Archivo} & \textbf{Contenido} \\
+\hline
+preguntas-semana6.txt & Respuestas de selección múltiple \\
+\hline
+server.js & Servidor con rutas POST /registro e /incidencia \\
+\hline
+prueba-api.txt & Resultados de pruebas de cada ruta \\
+\hline
+ejemplo-incidencia.txt & Ejemplo de JSON para reporte comunitario \\
+\hline
+reflexion-semana6.txt & Reflexión sobre reportes ciudadanos \\
+\hline
+package.json & Configuración del proyecto Node.js \\
+\hline
+\end{tabular}
+\caption{Archivos de la actividad}
+\end{table}
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item Se comprendió el formato JSON y su uso en el intercambio de datos.
+    \item Se aprendió a recibir y procesar datos con \texttt{req.body} en Express.
+    \item Se crearon rutas POST que registran información de ciudadanos.
+    \item Se reconoció la importancia de recibir datos estructurados para servicios comunitarios.
+\end{itemize}
+
+\section{Referencias}
+
+\begin{itemize}
+    \item Documentación de Express: \url{https://expressjs.com/}
+    \item Especificación JSON: \url{https://www.json.org/}
+    \item req.body - Express: \url{https://expressjs.com/en/api.html#req.body}
+\end{itemize}
+
+\end{document}

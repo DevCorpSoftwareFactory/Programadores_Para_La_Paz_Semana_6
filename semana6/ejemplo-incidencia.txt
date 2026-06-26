@@ -1,0 +1,53 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           EJEMPLO DE INCIDENCIA - TAREA SEMANA 6              ║
+║           Programadores Por La Paz                            ║
+║           JSON, req.body y Peticiones POST                    ║
+╚═══════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📡 EJEMPLO: Reporte de incidencia comunitaria
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Ruta: POST http://localhost:3000/incidencia
+
+JSON enviado por el ciudadano:
+
+{
+  "tipo": "Iluminación pública",
+  "descripcion": "La comunidad reporta que una lámpara del parque no funciona desde hace varios días."
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📡 RESPUESTA DEL SERVIDOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+{
+  "mensaje": "Incidencia registrada",
+  "tipo": "Iluminación pública",
+  "descripcion": "La comunidad reporta que una lámpara del parque no funciona desde hace varios días."
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 EXPLICACIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+El ciudadano envía un JSON con dos campos:
+  → tipo: categoría de la incidencia (ej: Iluminación pública)
+  → descripcion: detalle del problema reportado
+
+El servidor recibe estos datos mediante req.body, los procesa
+y devuelve una respuesta JSON confirmando que la incidencia
+fue registrada exitosamente.
+
+Este patrón puede utilizarse para:
+  → Reportes de infraestructura (baches, alumbrado, agua)
+  → Alertas de seguridad ciudadana
+  → Solicitudes de servicios públicos
+  → Participación en procesos comunitarios
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 6 - Junio 2026
+═════════════════════════════════════════════════════════════════

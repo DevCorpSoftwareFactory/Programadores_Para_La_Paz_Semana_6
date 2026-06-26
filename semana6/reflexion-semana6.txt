@@ -1,0 +1,56 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           REFLEXIÓN - TAREA SEMANA 6                          ║
+║           Programadores Por La Paz                            ║
+║           JSON, req.body y Peticiones POST                    ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA:                                                    │
+│  ¿Por qué es importante que las plataformas tecnológicas      │
+│  puedan recibir reportes o información enviada por los        │
+│  ciudadanos de forma estructurada?                            │
+└───────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📝 MI REFLEXIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Es fundamental que las plataformas tecnológicas puedan recibir
+información de los ciudadanos de forma estructurada porque
+permite organizar, clasificar y procesar los datos de manera
+automática, sin necesidad de intervención manual. Cuando un
+ciudadano envía un reporte con campos definidos como tipo,
+descripción y ubicación, el sistema puede dirigirlo
+automáticamente al área correspondiente, agilizando la atención
+y reduciendo errores.
+
+Además, la estructuración de datos facilita la generación de
+estadísticas y reportes que ayudan a las comunidades y
+autoridades a identificar patrones, priorizar problemas y tomar
+decisiones informadas. Por ejemplo, si múltiples ciudadanos
+reportan incidencias de iluminación en una zona específica, el
+sistema puede detectar la tendencia y activar protocolos de
+respuesta.
+
+Cuando una plataforma recibe datos organizados, también genera
+confianza en los usuarios, ya que ven que su reporte fue
+registrado correctamente y puede ser atendido. Esto fortalece
+la participación ciudadana, porque las personas saben que sus
+vozes serán escuchadas y procesadas de manera efectiva.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 PUNTOS CLAVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✓ Los datos estructurados permiten procesamiento automático
+  ✓ La organización facilita la toma de decisiones informadas
+  ✓ La confianza ciudadana se fortalece con registros correctos
+  ✓ La participación aumenta cuando los reportes se atienden
+  ✓ La tecnología al servicio de la comunidad es más eficiente
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 6 - Junio 2026
+═════════════════════════════════════════════════════════════════

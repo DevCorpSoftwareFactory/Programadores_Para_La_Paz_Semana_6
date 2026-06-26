@@ -1,0 +1,92 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           PRUEBAS DE API - TAREA SEMANA 6                     ║
+║           Programadores Por La Paz                            ║
+║           JSON, req.body y Peticiones POST                    ║
+╚═══════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📡 RUTA 1: POST /registro
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  URL: http://localhost:3000/registro
+  Método: POST
+
+  → Request Headers:
+    Content-Type: application/json
+
+  → Request Body (JSON):
+    {"nombre":"Maria","mensaje":"Hola comunidad"}
+
+  → Request (comando curl):
+    curl -s -X POST http://localhost:3000/registro \
+      -H "Content-Type: application/json" \
+      -d '{"nombre":"Maria","mensaje":"Hola comunidad"}'
+
+  → Response:
+    Status: 200 OK
+    Body:
+    {
+      "estado": "Datos recibidos",
+      "nombre": "Maria",
+      "mensaje": "Hola comunidad"
+    }
+
+  Explicación:
+    El servidor recibe un JSON con nombre y mensaje mediante
+    req.body, los procesa y devuelve una respuesta confirmando
+    que los datos fueron recibidos correctamente.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📡 RUTA 2: POST /incidencia
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  URL: http://localhost:3000/incidencia
+  Método: POST
+
+  → Request Headers:
+    Content-Type: application/json
+
+  → Request Body (JSON):
+    {
+      "tipo": "Iluminación pública",
+      "descripcion": "La comunidad reporta que una lámpara del parque no funciona desde hace varios días."
+    }
+
+  → Request (comando curl):
+    curl -s -X POST http://localhost:3000/incidencia \
+      -H "Content-Type: application/json" \
+      -d '{"tipo":"Iluminación pública","descripcion":"La comunidad reporta que una lámpara del parque no funciona desde hace varios días."}'
+
+  → Response:
+    Status: 200 OK
+    Body:
+    {
+      "mensaje": "Incidencia registrada",
+      "tipo": "Iluminación pública",
+      "descripcion": "La comunidad reporta que una lámpara del parque no funciona desde hace varios días."
+    }
+
+  Explicación:
+    El servidor recibe un JSON con tipo y descripción de una
+    incidencia comunitaria, los procesa mediante req.body y
+    devuelve una respuesta confirmando el registro.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 RESUMEN DE PRUEBAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Ruta            Método   Request                          Response
+  ──────────────────────────────────────────────────────────────────────────────────────────
+  /registro       POST     {"nombre":"Maria",...}           {"estado":"Datos recibidos",...}
+  /incidencia     POST     {"tipo":"Iluminación",...}       {"mensaje":"Incidencia registrada",...}
+
+  Ambas rutas respondieron correctamente con status 200 OK.
+  Los datos enviados en req.body fueron procesados y devueltos
+  en la respuesta JSON.
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 6 - Junio 2026
+═════════════════════════════════════════════════════════════════

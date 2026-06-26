@@ -1,0 +1,63 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           RESPUESTAS - TAREA SEMANA 6                         ║
+║           Programadores Por La Paz                            ║
+║           JSON, req.body y Peticiones POST                    ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA 1                                                   │
+│  ¿Qué es JSON?                                               │
+├───────────────────────────────────────────────────────────────┤
+│  A. Un sistema operativo                                      │
+│  B. Un formato de intercambio de datos usado entre            │
+│     aplicaciones                                              │
+│  C. Un editor de código                                       │
+│  D. Un navegador                                              │
+├───────────────────────────────────────────────────────────────┤
+│  ✔ RESPUESTA: B                                               │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA 2                                                   │
+│  ¿Qué permite express.json() en una aplicación Express?       │
+├───────────────────────────────────────────────────────────────┤
+│  A. Ejecutar JavaScript                                       │
+│  B. Leer datos enviados en formato JSON en una petición       │
+│  C. Crear bases de datos                                      │
+│  D. Crear páginas web                                         │
+├───────────────────────────────────────────────────────────────┤
+│  ✔ RESPUESTA: B                                               │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA 3                                                   │
+│  ¿Dónde se encuentran los datos enviados en una petición      │
+│  POST cuando usamos Express?                                  │
+├───────────────────────────────────────────────────────────────┤
+│  A. req.file                                                  │
+│  B. req.body                                                  │
+│  C. req.system                                                │
+│  D. req.data                                                  │
+├───────────────────────────────────────────────────────────────┤
+│  ✔ RESPUESTA: B                                               │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA 4                                                   │
+│  ¿Cuál de las siguientes opciones representa correctamente    │
+│  un objeto JSON?                                              │
+├───────────────────────────────────────────────────────────────┤
+│  A. nombre = "Juan"                                           │
+│  B. { nombre: Juan }                                          │
+│  C. { "nombre": "Juan" }                                      │
+│  D. nombre:Juan                                               │
+├───────────────────────────────────────────────────────────────┤
+│  ✔ RESPUESTA: C                                               │
+└───────────────────────────────────────────────────────────────┘
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 6 - Junio 2026
+═════════════════════════════════════════════════════════════════
